@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101b19">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./src/styles.css">
+  <style>#fullscreenButton { display: none; }</style>
+  <title>石岩 · 时间天气</title>
+</head>
+<body>
+  <h1 class="sr-only">深圳市宝安区石岩街道时间与天气</h1>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand" aria-label="此刻">
+        <i class="brand-icon" data-lucide="clock-3" aria-hidden="true"></i>
+        <div>
+          <p class="brand-name">此刻</p>
+          <p class="brand-place">深圳 · 宝安石岩</p>
+        </div>
+      </div>
+
+      <div class="top-actions">
+        <div class="connection-pill" id="connectionPill" data-state="loading">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="connectionText">正在更新</span>
+        </div>
+        <button class="icon-button" id="refreshButton" type="button" aria-label="刷新天气" title="刷新天气">
+          <i data-lucide="refresh-cw" aria-hidden="true"></i>
+        </button>
+        <button class="icon-button" id="fullscreenButton" type="button" aria-label="进入全屏" title="进入全屏">
+          <i data-lucide="maximize" aria-hidden="true"></i>
+        </button>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <section class="hero" aria-label="当前时间和天气">
+        <div class="clock-panel">
+          <p class="date-line">
+            <i data-lucide="calendar-days" aria-hidden="true"></i>
+            <span id="dateText">正在读取日期</span>
+          </p>
+          <time class="clock" id="clock" aria-label="深圳时间">
+            <span id="hours">--</span><span class="colon">:</span><span id="minutes">--</span><span class="seconds" id="seconds">--</span>
+          </time>
+          <div class="clock-meta">
+            <span>深圳时间</span>
+            <span class="meta-divider" aria-hidden="true"></span>
+            <span>UTC+8</span>
+          </div>
+        </div>
+
+        <section class="weather-panel" aria-labelledby="conditionText">
+          <div class="weather-heading">
+            <div class="location-line">
+              <i data-lucide="map-pin" aria-hidden="true"></i>
+              <span>石岩街道</span>
+            </div>
+            <span class="data-time" id="currentDataTime">等待天气数据</span>
+          </div>
+
+          <div class="weather-main">
+            <div class="current-weather-icon" id="currentWeatherIcon" aria-hidden="true">
+              <i data-lucide="cloudy"></i>
+            </div>
+            <div class="temperature-wrap">
+              <p class="temperature"><span id="temperature">--</span><span class="temperature-unit">°C</span></p>
+              <h2 class="condition" id="conditionText">正在读取天气</h2>
+            </div>
+          </div>
+
+          <div class="weather-details" aria-label="天气详情">
+            <div class="detail-item">
+              <i data-lucide="thermometer" aria-hidden="true"></i>
+              <div><span class="detail-label">体感</span><strong id="apparentTemperature">--°</strong></div>
+            </div>
+            <div class="detail-item">
+              <i data-lucide="droplets" aria-hidden="true"></i>
+              <div><span class="detail-label">湿度</span><strong id="humidity">--%</strong></div>
+            </div>
+            <div class="detail-item">
+              <i data-lucide="wind" aria-hidden="true"></i>
+              <div><span class="detail-label">风速</span><strong id="windSpeed">-- km/h</strong></div>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <section class="forecast" aria-labelledby="forecastTitle">
+        <div class="forecast-heading">
+          <h2 id="forecastTitle">未来五天</h2>
+          <span id="lastUpdated">尚未更新</span>
+        </div>
+        <div class="forecast-grid" id="forecastList" aria-live="polite">
+          <p class="forecast-placeholder">天气预报加载中…</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p class="status-message" id="statusMessage" role="status" aria-live="polite">正在连接天气服务…</p>
+      <p class="sources">
+        <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">天气 · Open-Meteo</a>
+        <span aria-hidden="true">／</span>
+        <a href="https://www.openstreetmap.org/relation/6661698" target="_blank" rel="noopener noreferrer">位置 · OpenStreetMap</a>
+      </p>
+    </footer>
+  </div>
+
+  <script defer src="./assets/vendor/lucide.min.js"></script>
+  <script defer src="./src/main.js"></script>
+</body>
+</html>
