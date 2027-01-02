@@ -20,3 +20,8 @@ Thumbs.db
 # Local signing material
 *.jks
 *.keystore
+
+# Guanyin Pet bot signing & build outputs (never commit keystore)
+guanyin-pet-bot/source/keystore/
+guanyin-pet-bot/.build-gyp/
+!guanyin-pet-bot/apk/*.apk

@@ -1,0 +1,333 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E9EFE8"
+    android:clipToPadding="false"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="18dp"
+        android:paddingTop="12dp"
+        android:paddingEnd="18dp"
+        android:paddingBottom="44dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:layout_marginBottom="14dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="SHU · INFANTRY · NO.100072"
+                    android:textColor="#2D6A4F"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.14" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="关银屏 · 桌面守护"
+                    android:fontFamily="serif"
+                    android:textColor="#182821"
+                    android:textSize="28sp"
+                    android:textStyle="bold" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="巾帼战阵入屏来 · 跨应用悬浮桌宠"
+                    android:textColor="#4A5E52"
+                    android:textSize="14sp" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="46dp"
+                android:layout_height="56dp"
+                android:background="@drawable/bg_seal"
+                android:gravity="center"
+                android:text="蜀\n步"
+                android:textColor="#FFFFFF"
+                android:textSize="17sp"
+                android:fontFamily="serif"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/perm_status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/bg_soft_box"
+            android:padding="12dp"
+            android:textColor="#182821"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <com.gyp.desktop.pet.PreviewStage
+            android:id="@+id/preview_stage"
+            android:layout_width="match_parent"
+            android:layout_height="350dp"
+            android:layout_marginBottom="14dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="选择形态 · Q版透明立绘更适合悬浮小尺寸"
+            android:textColor="#182821"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="12dp">
+
+            <LinearLayout
+                android:id="@+id/skin_0"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="5dp"
+                android:orientation="vertical"
+                android:gravity="center_horizontal"
+                android:paddingTop="8dp"
+                android:paddingBottom="9dp"
+                android:paddingStart="4dp"
+                android:paddingEnd="4dp">
+                <ImageView android:layout_width="match_parent" android:layout_height="68dp" android:src="@drawable/pet_green" android:scaleType="fitCenter" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="竹青 Q 版" android:textColor="#182821" android:textSize="13sp" android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/skin_1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="3dp"
+                android:layout_marginEnd="3dp"
+                android:orientation="vertical"
+                android:gravity="center_horizontal"
+                android:paddingTop="8dp"
+                android:paddingBottom="9dp"
+                android:paddingStart="4dp"
+                android:paddingEnd="4dp">
+                <ImageView android:layout_width="match_parent" android:layout_height="68dp" android:src="@drawable/pet_red" android:scaleType="fitCenter" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="丹枫 Q 版" android:textColor="#182821" android:textSize="13sp" android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/skin_2"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="5dp"
+                android:orientation="vertical"
+                android:gravity="center_horizontal"
+                android:paddingTop="8dp"
+                android:paddingBottom="9dp"
+                android:paddingStart="4dp"
+                android:paddingEnd="4dp">
+                <ImageView android:layout_width="match_parent" android:layout_height="68dp" android:src="@drawable/official_card" android:scaleType="fitCenter" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="官方原画" android:textColor="#182821" android:textSize="13sp" android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:padding="14dp"
+            android:layout_marginBottom="14dp">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="动画引擎与 Codex 宠物包" android:textColor="#182821" android:textSize="16sp" android:textStyle="bold" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="序列帧使用真正多帧姿势图集；上方立绘预览仅在立绘模式下生效" android:textColor="#4A5E52" android:textSize="12sp" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:orientation="horizontal">
+                <Button android:id="@+id/engine_mode_btn" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_marginEnd="4dp" android:textSize="12sp" android:text="切换动画引擎" />
+                <Button android:id="@+id/sprite_pack_btn" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_marginStart="4dp" android:textSize="12sp" android:text="切换角色" />
+            </LinearLayout>
+            <Button android:id="@+id/import_sprite_btn" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="8dp" android:textSize="13sp" android:text="导入 Codex 宠物包（pet.json + spritesheet 的 ZIP）" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/primary_btn"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:background="#2D6A4F"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="20dp">
+            <Button
+                android:id="@+id/stop_btn"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="5dp"
+                android:background="@drawable/bg_btn_light"
+                android:text="收回桌面上的她"
+                android:textColor="#182821"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+            <Button
+                android:id="@+id/test_btn"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_marginStart="5dp"
+                android:background="@drawable/bg_btn_light"
+                android:text="测试喝水提醒"
+                android:textColor="#182821"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:padding="18dp"
+            android:layout_marginBottom="18dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="serif" android:text="悬浮与养成设置" android:textColor="#182821" android:textSize="20sp" android:textStyle="bold" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:text="更改后自动同步到桌面上的关银屏" android:textColor="#4A5E52" android:textSize="12sp" />
+
+            <TextView android:id="@+id/size_value" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#182821" android:textSize="14sp" />
+            <SeekBar android:id="@+id/size_seek" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="120" android:layout_marginBottom="4dp" />
+            <Button android:id="@+id/size_reset_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="@drawable/bg_btn_light" android:textColor="#182821" android:text="恢复自适应默认" android:textSize="12sp" android:minHeight="36dp" android:layout_marginBottom="8dp" />
+
+            <TextView android:id="@+id/alpha_value" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#182821" android:textSize="14sp" />
+            <SeekBar android:id="@+id/alpha_seek" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="60" android:layout_marginBottom="10dp" />
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp" android:text="桌面行为模式" android:textColor="#182821" android:textSize="14sp" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <Button android:id="@+id/mode_0" android:layout_width="0dp" android:layout_height="46dp" android:layout_weight="1" android:layout_marginEnd="4dp" android:background="@drawable/bg_btn_light" android:text="驻守原地" android:textSize="13sp" android:textColor="#182821" />
+                <Button android:id="@+id/mode_1" android:layout_width="0dp" android:layout_height="46dp" android:layout_weight="1" android:layout_marginStart="4dp" android:layout_marginEnd="4dp" android:background="@drawable/bg_btn_light" android:text="屏幕巡游" android:textSize="13sp" android:textColor="#182821" />
+                <Button android:id="@+id/mode_2" android:layout_width="0dp" android:layout_height="46dp" android:layout_weight="1" android:layout_marginStart="4dp" android:background="@drawable/bg_btn_light" android:text="安静小憩" android:textSize="13sp" android:textColor="#182821" />
+            </LinearLayout>
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:layout_marginBottom="8dp" android:text="久坐喝水提醒（悬浮服务运行期间生效）" android:textColor="#182821" android:textSize="14sp" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <Button android:id="@+id/rm_0" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_marginEnd="3dp" android:background="@drawable/bg_btn_light" android:text="关闭" android:textSize="13sp" android:textColor="#182821" />
+                <Button android:id="@+id/rm_1" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_marginStart="3dp" android:layout_marginEnd="3dp" android:background="@drawable/bg_btn_light" android:text="30分钟" android:textSize="13sp" android:textColor="#182821" />
+                <Button android:id="@+id/rm_2" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_marginStart="3dp" android:layout_marginEnd="3dp" android:background="@drawable/bg_btn_light" android:text="45分钟" android:textSize="13sp" android:textColor="#182821" />
+                <Button android:id="@+id/rm_3" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_marginStart="3dp" android:background="@drawable/bg_btn_light" android:text="60分钟" android:textSize="13sp" android:textColor="#182821" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:background="@drawable/bg_soft_box"
+                android:padding="12dp"
+                android:text="手势速记：轻点 = 轮换多种动作 · 拖动 = 换位置 · 长按 = 15 格动作/AI 菜单 · 双击 = 贴边小头像（再点展开）"
+                android:textColor="#182821"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:padding="18dp"
+            android:layout_marginBottom="18dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="serif" android:text="关银屏 · 武将小档案" android:textColor="#182821" android:textSize="20sp" android:textStyle="bold" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:text="来自你提供的《率土之滨》武将库页面" android:textColor="#4A5E52" android:textSize="12sp" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="蜀 · 步兵   COST 3.0   攻击距离 2\n初始攻击 80   初始防御 84   初始谋略 63\n初始攻城 15   初始速度 33" android:textColor="#182821" android:textSize="14sp" android:lineSpacingMultiplier="1.35" />
+            <TextView android:id="@+id/archive_stats" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:background="@drawable/bg_soft_box" android:padding="10dp" android:textColor="#2D6A4F" android:textSize="13sp" android:textStyle="bold" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="基础战法 · 巾帼战阵" android:textColor="#B52B3C" android:textSize="15sp" android:textStyle="bold" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="使自身造成的攻击伤害提高40.0%，且对敌军群体发动主动战法攻击（伤害率120.0%），但无法进行普通攻击。" android:textColor="#4A5E52" android:textSize="13sp" android:lineSpacingMultiplier="1.3" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="可拆战法 · 远攻秘策" android:textColor="#2D6A4F" android:textSize="14sp" android:textStyle="bold" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:layout_marginBottom="12dp" android:text="使自身攻击、谋略属性提高20.0，攻击距离+1；战斗开始后前3回合友军全体获得同样增益。" android:textColor="#4A5E52" android:textSize="13sp" android:lineSpacingMultiplier="1.3" />
+            <Button android:id="@+id/source_btn" android:layout_width="match_parent" android:layout_height="46dp" android:background="@drawable/bg_btn_light" android:text="打开官网关银屏页面 ↗" android:textColor="#2D6A4F" android:textSize="14sp" android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:padding="18dp"
+            android:layout_marginBottom="18dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="serif" android:text="华为平板部署指南" android:textColor="#182821" android:textSize="20sp" android:textStyle="bold" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:text="装好后只需要做一次权限设置" android:textColor="#4A5E52" android:textSize="12sp" />
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10dp" android:text="01  安装 APK\n把安装包传到平板，在「文件管理」中点开安装。若提示未知来源，允许当前文件管理器安装应用；如系统开启纯净模式，按提示选择「仍要安装」。" android:textColor="#182821" android:textSize="13sp" android:lineSpacingMultiplier="1.35" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10dp" android:text="02  授予悬浮窗权限\n点本页绿色「召唤」按钮，系统会跳到「显示在其他应用上层」页面，找到「关银屏桌宠」并允许。回到 App 后她会自动出现在桌面右下角。" android:textColor="#182821" android:textSize="13sp" android:lineSpacingMultiplier="1.35" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10dp" android:text="03  防止后台被清理\n设置 → 应用和服务 → 应用启动管理 → 关银屏桌宠：关闭「自动管理」，手动允许自启动、关联启动、后台活动；手机管家中加入清理白名单。" android:textColor="#182821" android:textSize="13sp" android:lineSpacingMultiplier="1.35" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="04  小窗与分屏\n部分鸿蒙 / EMUI 版本在锁屏、特定全屏游戏或小窗场景会临时限制第三方悬浮层，回到桌面重新点一次召唤即可恢复。" android:textColor="#182821" android:textSize="13sp" android:lineSpacingMultiplier="1.35" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:background="@drawable/bg_warn_box"
+                android:padding="12dp"
+                android:text="兼容性：本 APK 支持 Android 7.0+ 及可安装安卓应用的 HarmonyOS 2 / 3 / 4 平板。纯血鸿蒙 HarmonyOS NEXT（5.0+，不支持 APK）无法安装此包；那种机型可用网页版在浏览器内互动（网页无法跨应用悬浮）。"
+                android:textColor="#7E2632"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:lineSpacingMultiplier="1.3" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:padding="18dp"
+            android:layout_marginBottom="18dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="serif" android:text="武将小队 · 骨骼精模 / 3D 立体" android:textColor="#182821" android:textSize="20sp" android:textStyle="bold" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:layout_marginBottom="10dp" android:text="点武将按钮召唤其骨骼精模（人马四肢关节独立骨骼动作、眨眼口型），再点一次切到 3D 立体。关羽含赤兔马。" android:textColor="#4A5E52" android:textSize="12sp" android:lineSpacingMultiplier="1.3" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <Button android:id="@+id/hero_gy_btn" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_marginEnd="4dp" android:background="@drawable/bg_btn_light" android:text="关羽 + 赤兔" android:textColor="#2D6A4F" android:textSize="14sp" android:textStyle="bold" />
+                <Button android:id="@+id/hero_gj_btn" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_marginStart="4dp" android:layout_marginEnd="4dp" android:background="@drawable/bg_btn_light" android:text="郭嘉" android:textColor="#2D6A4F" android:textSize="14sp" android:textStyle="bold" />
+                <Button android:id="@+id/hero_wy_btn" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_marginStart="4dp" android:background="@drawable/bg_btn_light" android:text="王异" android:textColor="#2D6A4F" android:textSize="14sp" android:textStyle="bold" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal">
+                <Button android:id="@+id/hero_form_btn" android:layout_width="0dp" android:layout_height="46dp" android:layout_weight="2" android:layout_marginEnd="4dp" android:background="@drawable/bg_soft_box" android:text="切换 2D / 3D 形态" android:textColor="#B52B3C" android:textSize="13sp" android:textStyle="bold" />
+                <Button android:id="@+id/hero_home_btn" android:layout_width="0dp" android:layout_height="46dp" android:layout_weight="1" android:layout_marginStart="4dp" android:background="@drawable/bg_btn_light" android:text="切回关银屏" android:textColor="#2D6A4F" android:textSize="13sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+                <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:padding="18dp"
+            android:layout_marginBottom="18dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="serif" android:text="AI 伴侣 · Live2D 骨骼" android:textColor="#182821" android:textSize="20sp" android:textStyle="bold" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:layout_marginBottom="10dp" android:text="支持 Grok / DeepSeek / Kimi 等模型 · 本地免费语音 · 按住说话识别 · 动作口型记忆联动。点桌面气泡或长按菜单「聊天」可直接对话。" android:textColor="#4A5E52" android:textSize="12sp" android:lineSpacingMultiplier="1.3" />
+            <Button android:id="@+id/ai_chat_btn" android:layout_width="match_parent" android:layout_height="48dp" android:background="@drawable/bg_btn_light" android:text="与关银屏聊天（AI 对话）" android:textColor="#2D6A4F" android:textSize="15sp" android:textStyle="bold" />
+            <Button android:id="@+id/ai_settings_btn" android:layout_width="match_parent" android:layout_height="46dp" android:layout_marginTop="8dp" android:background="@drawable/bg_btn_light" android:text="AI 大脑 / TTS / 语音识别 / 角色卡设置" android:textColor="#182821" android:textSize="14sp" />
+            <Button android:id="@+id/l2d_mode_btn" android:layout_width="match_parent" android:layout_height="46dp" android:layout_marginTop="8dp" android:background="@drawable/bg_soft_box" android:text="切换 Live2D 骨骼形象" android:textColor="#B52B3C" android:textSize="14sp" android:textStyle="bold" />
+            <Button android:id="@+id/ai_test_tts_btn" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="8dp" android:background="@drawable/bg_btn_light" android:text="试听关银屏本地语音（免费）" android:textColor="#182821" android:textSize="13sp" />
+        </LinearLayout>
+
+        <Button android:id="@+id/help_btn" android:layout_width="match_parent" android:layout_height="50dp" android:background="@drawable/bg_btn_light" android:text="查看快捷操作与常见问题" android:textColor="#182821" android:textSize="14sp" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:gravity="center" android:text="非官方个人兴趣作品 · 仅供学习交流\n角色设定与官方原画版权归网易《率土之滨》相关权利人\nQ版立绘为基于参考立绘生成的同人形象" android:textColor="#4A5E52" android:textSize="11sp" android:lineSpacingMultiplier="1.3" />
+    </LinearLayout>
+</ScrollView>

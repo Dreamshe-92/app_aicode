@@ -1,0 +1,81 @@
+{
+	"Version": 3,
+	"FileReferences": {
+		"Moc": "guanyin_parts.moc3",
+		"Textures": [
+			"guanyin_parts.2048/texture_00.png"
+		],
+		"Physics": "guanyin_parts.physics3.json",
+		"DisplayInfo": "guanyin_parts.cdi3.json",
+		"Expressions": [
+			{
+				"Name": "微笑",
+				"File": "guanyin_parts.smile.exp3.json"
+			},
+			{
+				"Name": "悲伤",
+				"File": "guanyin_parts.sad.exp3.json"
+			},
+			{
+				"Name": "生气",
+				"File": "guanyin_parts.angry.exp3.json"
+			},
+			{
+				"Name": "惊讶",
+				"File": "guanyin_parts.surprised.exp3.json"
+			},
+			{
+				"Name": "害羞",
+				"File": "guanyin_parts.shy.exp3.json"
+			},
+			{
+				"Name": "阴沉",
+				"File": "guanyin_parts.gloom.exp3.json"
+			}
+		],
+		"Motions": {
+			"Idle": [
+				{
+					"File": "guanyin_parts.idle.motion3.json"
+				}
+			],
+			"Blink": [
+				{
+					"File": "guanyin_parts.blink.motion3.json"
+				}
+			],
+			"Nod": [
+				{
+					"File": "guanyin_parts.nod.motion3.json"
+				}
+			],
+			"Shake": [
+				{
+					"File": "guanyin_parts.shake.motion3.json"
+				}
+			],
+			"Talk": [
+				{
+					"File": "guanyin_parts.talk.motion3.json"
+				}
+			]
+		}
+	},
+	"Groups": [
+		{
+			"Target": "Parameter",
+			"Name": "EyeBlink",
+			"Ids": [
+				"ParamEyeLOpen",
+				"ParamEyeROpen"
+			]
+		},
+		{
+			"Target": "Parameter",
+			"Name": "LipSync",
+			"Ids": [
+				"ParamMouthOpenY"
+			]
+		}
+	]
+}
